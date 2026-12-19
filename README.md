@@ -1,3 +1,3 @@
 # DarsheelRath.github.io
 
-Open Blookgle
+<a href="darsheelrath.github.io/blookgle">Open Blookgle</a>
